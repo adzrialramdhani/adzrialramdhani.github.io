@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portofolio Muhamad Adzrial Ramdhani, mahasiswa Teknik Informatika yang tertarik pada pengembangan web, IoT, jaringan komputer, dan machine learning.">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Muhamad Adzrial Ramdhani — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> adzrial<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Keahlian</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyek</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Sertifikasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+          <li class="nav-item ms-lg-2"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan light mode" title="Ganti tema"><i class="bi bi-sun-fill"></i><span class="d-lg-none ms-2">Ganti tema</span></button></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm rounded-pill px-3" href="#contact">Hubungi Saya <i class="bi bi-arrow-up-right"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero-section section-space">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <div class="eyebrow"><span class="status-dot"></span> TERBUKA UNTUK PELUANG INTERNSHIP</div>
+            <p class="hero-kicker mt-4 mb-2">Halo, saya</p>
+            <h1>Muhamad Adzrial<br><span class="gradient-text">Ramdhani.</span></h1>
+            <h2 class="hero-role">Informatics Engineering Student</h2>
+            <p class="hero-description">Saya tertarik pada teknologi informasi, pengembangan web, jaringan komputer, Internet of Things (IoT), dan machine learning. Senang mempelajari hal baru serta membangun solusi teknologi yang bermanfaat.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg rounded-pill px-4" href="#projects">Lihat Proyek <i class="bi bi-arrow-down-right ms-1"></i></a>
+              <a class="btn btn-ghost btn-lg rounded-pill px-4" href="#contact">Kontak Saya <i class="bi bi-envelope ms-1"></i></a>
+            </div>
+            <div class="hero-socials d-flex gap-3 mt-5">
+              <!-- Ganti # dengan URL profil LinkedIn/GitHub milik Anda -->
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="mailto:emailanda@example.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="profile-wrap">
+              <div class="profile-orbit orbit-one"></div><div class="profile-orbit orbit-two"></div>
+              <div class="profile-card">
+                <img src="assets/profile.jpg" alt="Foto profil Muhamad Adzrial Ramdhani" class="profile-image"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="profile-placeholder"><i class="bi bi-person-fill"></i><span>Tambahkan foto profil</span><small>assets/profile.jpg</small></div>
+                <div class="profile-caption"><span class="caption-line"></span><div><strong>Adzrial Ramdhani</strong><small>Informatics Engineering</small></div><i class="bi bi-arrow-up-right ms-auto"></i></div>
+              </div>
+              <div class="floating-chip chip-top"><i class="bi bi-code-slash"></i> Web & Development</div>
+              <div class="floating-chip chip-bottom"><i class="bi bi-cpu"></i> IoT & Machine Learning</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom-line mt-5 pt-4">
+          <span>BERBASIS DI SUKABUMI, INDONESIA</span><span class="scroll-hint">SCROLL UNTUK MELIHAT <i class="bi bi-arrow-down"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-space">
+      <div class="container">
+        <div class="section-heading"><span class="section-index">01 / TENTANG</span><h2>Mengenal saya<span class="gradient-text"> lebih dekat.</span></h2></div>
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7"><div class="surface-card about-card h-100">
+            <p class="lead-copy">Saya adalah mahasiswa <strong>Teknik Informatika</strong> di <strong>Universitas Nusa Putra</strong> yang memiliki minat untuk terus berkembang di bidang teknologi.</p>
+            <p>Saya senang mengeksplorasi bagaimana perangkat lunak, jaringan, dan perangkat keras dapat saling terintegrasi untuk menyelesaikan permasalahan nyata. Melalui perkuliahan, pelatihan, dan proyek mandiri, saya berusaha mengembangkan kemampuan teknis sekaligus komunikasi dan kerja sama tim.</p>
+            <p>Saat ini saya berfokus memperkuat pengalaman praktis dan terbuka terhadap kesempatan internship maupun kolaborasi.</p>
+            <a href="#contact" class="text-link">Mari terhubung <i class="bi bi-arrow-up-right"></i></a>
+          </div></div>
+          <div class="col-lg-5"><div class="row g-3 h-100">
+            <div class="col-12"><div class="mini-info-card"><i class="bi bi-mortarboard"></i><div><small>PENDIDIKAN</small><strong>Universitas Nusa Putra</strong><span>Teknik Informatika</span></div></div></div>
+            <div class="col-12"><div class="mini-info-card"><i class="bi bi-geo-alt"></i><div><small>LOKASI</small><strong>Sukabumi, Indonesia</strong><span>Jawa Barat</span></div></div></div>
+            <div class="col-12"><div class="mini-info-card"><i class="bi bi-lightbulb"></i><div><small>MINAT UTAMA</small><strong>Technology & Innovation</strong><span>Web · IoT · Networking · ML</span></div></div></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-space section-muted">
+      <div class="container">
+        <div class="section-heading"><span class="section-index">02 / KEAHLIAN</span><h2>Teknologi yang saya<span class="gradient-text"> pelajari.</span></h2><p>Bidang dan tools yang saya gunakan atau pelajari melalui perkuliahan, pelatihan, dan proyek.</p></div>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-html"></i><strong>HTML & CSS</strong><span>Web Structure & Styling</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-js"></i><strong>JavaScript</strong><span>Web Interactivity</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-py"></i><strong>Python</strong><span>Programming & Data</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-router"></i><strong>Networking</strong><span>Network Fundamentals</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-terminal"></i><strong>Linux</strong><span>Linux Essentials</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-cpu"></i><strong>Internet of Things</strong><span>ESP32 & Sensors</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-database"></i><strong>Database</strong><span>Data Management</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-diagram-3"></i><strong>Machine Learning</strong><span>Random Forest Basics</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-tools"></i><strong>IT Support & Troubleshooting</strong><span>Technical Support</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-file-earmark-spreadsheet"></i><strong>Microsoft Office</strong><span>Office Productivity Tools</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-pc-display"></i><strong>Computer Hardware & Software</strong><span>Computer Basics & Maintenance</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-diagram-2"></i><strong>Basic Computer Networking</strong><span>Network Fundamentals</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-clipboard-data"></i><strong>Data Entry & Administration</strong><span>Data Processing & Records</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-router"></i><strong>MikroTik Networking</strong><span>Router Configuration Basics</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-chat-dots"></i><strong>Communication</strong><span>Communication Skills</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-people"></i><strong>Teamwork</strong><span>Team Collaboration</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-lightbulb"></i><strong>Problem Solving</strong><span>Analytical Thinking</span></div></div>
+        </div>
+        <p class="skill-note mt-3"><i class="bi bi-info-circle me-2"></i>Daftar ini menggambarkan bidang yang sedang dan telah dipelajari, bukan klaim tingkat kemahiran profesional.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section-space">
+      <div class="container">
+        <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3"><div><span class="section-index">03 / PROYEK</span><h2>Beberapa hal yang<span class="gradient-text"> saya bangun.</span></h2><p>Proyek akademik dan eksplorasi teknologi.</p></div><span class="project-count">01 — 03</span></div>
+        <div class="row g-4">
+          <div class="col-lg-6"><article class="project-card featured-project">
+            <div class="project-visual visual-iot"><div class="visual-top"><span>FEATURED PROJECT</span><i class="bi bi-arrow-up-right"></i></div><div class="iot-graphic"><i class="bi bi-cpu"></i><span class="pulse-ring"></span><span class="pulse-ring ring-two"></span></div><div class="visual-label">ESP32 / RANDOM FOREST / IoT</div></div>
+            <div class="project-content"><div class="project-meta"><span>IoT · Machine Learning</span><span>01</span></div><h3>Monitoring & Prediksi Kualitas Makanan</h3><p>Prototype berbasis ESP32 untuk memantau kondisi penyimpanan makanan dan mengklasifikasikan kualitas menggunakan algoritma Random Forest.</p><div class="tag-list"><span>ESP32</span><span>Random Forest</span><span>Firebase</span><span>Sensor</span></div></div>
+          </article></div>
+          <div class="col-lg-6"><div class="row g-4 h-100">
+            <div class="col-12"><article class="project-card compact-project"><div class="project-visual visual-dashboard"><i class="bi bi-graph-up-arrow"></i><span>REAL-TIME DASHBOARD</span></div><div class="project-content"><div class="project-meta"><span>Web Development</span><span>02</span></div><h3>Dashboard Monitoring Sensor</h3><p>Dashboard web untuk menampilkan data sensor, hasil prediksi, riwayat pemantauan, dan visualisasi data melalui Firebase.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div></div></article></div>
+            <div class="col-12"><article class="project-card compact-project"><div class="project-visual visual-network"><i class="bi bi-diagram-3"></i><span>NETWORKING</span></div><div class="project-content"><div class="project-meta"><span>Network Technology</span><span>03</span></div><h3>Praktik Jaringan Komputer</h3><p>Eksplorasi konsep jaringan, konfigurasi perangkat, administrasi Linux, dan dasar keamanan jaringan melalui pembelajaran serta pelatihan.</p><div class="tag-list"><span>Networking</span><span>Linux</span><span>MikroTik</span></div></div></article></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section-space section-muted">
+      <div class="container">
+        <div class="section-heading"><span class="section-index">04 / PELATIHAN</span><h2>Belajar dan terus<span class="gradient-text"> berkembang.</span></h2><p>Pelatihan dan sertifikasi yang pernah diikuti.</p></div>
+        <div class="certificate-list">
+          <a class="certificate-item certificate-link" href="assets/certificate-hcia-cloud.png" target="_blank" rel="noopener">
+            <div class="certificate-icon"><i class="bi bi-cloud"></i></div>
+            <div class="certificate-info"><h3>HCIA – Cloud Service V3.5</h3><p>Huawei ICT Academy — Certificate of Completion, 17 September 2026.</p></div>
+            <span class="certificate-type">CLOUD</span><i class="bi bi-arrow-up-right ms-3"></i>
+          </a>
+          <a class="certificate-item certificate-link" href="assets/certificate-linux-essentials.pdf" target="_blank" rel="noopener">
+            <div class="certificate-icon"><i class="bi bi-terminal"></i></div>
+            <div class="certificate-info"><h3>Cisco Linux Essentials</h3><p>Universitas Nusa Putra melalui Cisco Networking Academy — selesai 26 September 2026.</p></div>
+            <span class="certificate-type">LINUX</span><i class="bi bi-arrow-up-right ms-3"></i>
+          </a>
+          <a class="certificate-item certificate-link" href="assets/certificate-mikrotik-mtcna.pdf" target="_blank" rel="noopener">
+            <div class="certificate-icon"><i class="bi bi-router"></i></div>
+            <div class="certificate-info"><h3>MikroTik Certified Network Associate (MTCNA)</h3><p>Sertifikasi MTCNA — diterbitkan 7 Februari 2026.</p></div>
+            <span class="certificate-type">NETWORK</span><i class="bi bi-arrow-up-right ms-3"></i>
+          </a>
+          <a class="certificate-item certificate-link" href="assets/certificate-tpa-bappenas.pdf" target="_blank" rel="noopener">
+            <div class="certificate-icon"><i class="bi bi-award"></i></div>
+            <div class="certificate-info"><h3>Tes Potensi Akademik (TPA) — Bappenas</h3><p>Laporan skor tes melalui GTTC Sukabumi — 15 Agustus 2026.</p></div>
+            <span class="certificate-type">ASSESSMENT</span><i class="bi bi-arrow-up-right ms-3"></i>
+          </a>
+          <a class="certificate-item certificate-link" href="assets/certificate-public-speaking.pdf" target="_blank" rel="noopener">
+            <div class="certificate-icon"><i class="bi bi-mic"></i></div>
+            <div class="certificate-info"><h3>Public Speaking — EPDC</h3><p>Program Public Speaking Novice Level; sertifikat dan lembar nilai tersedia.</p></div>
+            <span class="certificate-type">SOFT SKILL</span><i class="bi bi-arrow-up-right ms-3"></i>
+          </a>
+        </div>
+        <p class="skill-note mt-3"><i class="bi bi-info-circle me-2"></i>Klik salah satu pelatihan untuk membuka sertifikat asli pada tab baru.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section-space">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6"><span class="section-index">05 / KONTAK</span><h2>Mari buat sesuatu<br><span class="gradient-text">yang berdampak.</span></h2><p>Saya terbuka untuk kesempatan internship, diskusi, dan kolaborasi di bidang teknologi. Silakan hubungi saya melalui kontak berikut.</p>
+              <div class="contact-links">
+                <a href="mailto:emailanda@example.com"><i class="bi bi-envelope"></i><span><small>EMAIL</small><strong>emailanda@example.com</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
+                <a href="#" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span><small>LINKEDIN</small><strong>Tambahkan URL LinkedIn</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
+                <a href="#" target="_blank" rel="noopener"><i class="bi bi-github"></i><span><small>GITHUB</small><strong>Tambahkan URL GitHub</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
+              </div>
+            </div>
+            <div class="col-lg-6"><form id="contactForm" class="contact-form">
+              <label for="name">Nama</label><input id="name" name="name" type="text" placeholder="Nama Anda" required>
+              <label for="email">Email</label><input id="email" name="email" type="email" placeholder="email@contoh.com" required>
+              <label for="message">Pesan</label><textarea id="message" name="message" rows="4" placeholder="Ceritakan keperluan Anda..." required></textarea>
+              <button class="btn btn-primary rounded-pill px-4 mt-3" type="submit">Kirim melalui Email <i class="bi bi-send ms-1"></i></button>
+              <small class="form-note">Form ini akan membuka aplikasi email Anda untuk mengirim pesan.</small>
+            </form></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3"><a class="navbar-brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> adzrial<span class="brand-dot">.</span></a><span>© <span id="year"></span> Muhamad Adzrial Ramdhani. Dibuat dengan semangat belajar.</span><a href="#home" class="back-top">KEMBALI KE ATAS <i class="bi bi-arrow-up"></i></a></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
